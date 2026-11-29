@@ -8,9 +8,9 @@ Servicio de inferencia que recibe el texto de un commit y lo clasifica como `fea
 
 | Integrante | Rol |
 |---|---|
-| Esneider Osorio Varon | _COMPLETAR_ |
-| Jeronimo Reyes Rodriguez | _COMPLETAR_ |
-| Johan Alvarez Peña | _COMPLETAR_ |
+| Esneider Osorio Varon | Backend e integración del LLM (API FastAPI, motores `eco`/`ollama`) |
+| Jeronimo Reyes Rodriguez | Infraestructura y despliegue (Docker, Docker Compose, CI/CD) |
+| Johan Alvarez Peña | Base de datos y pruebas (PostgreSQL, `tests/`, documentación técnica) |
 
 Perfil de hardware con el que se trabajó: _COMPLETAR (A, B, C o D)_ — modelo: _COMPLETAR_.
 
@@ -84,6 +84,10 @@ setup.sh / diagnostico.sh   Aprovisionamiento y reporte del entorno
 | `psycopg2.OperationalError: connection refused` | BD no lista o host incorrecto | `docker compose ps`; dentro de Compose el host es `db` |
 | `FATAL: password authentication failed` | Contraseña distinta entre `.env` y `db/init.sql` | Alinearlas y `docker compose down -v` |
 | La API responde 500 con motor `ollama` | Ollama detenido o modelo no descargado | `ollama list` y `sudo systemctl status ollama` |
+
+## Video de demostración
+
+_COMPLETAR: enlace al video (3 a 5 minutos)._
 
 ## Documentación
 
